@@ -14,8 +14,8 @@ I'm an aspiring software developer passionate about building applications and so
 
 ### 🚀 Projects
 
-- **Point of Sale (POS) System** – Developing a desktop-based application using Java and MySQL.
 - **Class Management System** – Developing a web-based application using Java, Spring Boot, MySQL, HTML, CSS and JavaScript.
+- **Point of Sale (POS) System** – Developing a desktop-based application using Java and MySQL.
 
 ### 🌱 Currently Learning
 
