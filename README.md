@@ -14,7 +14,7 @@ I'm interested in software development and enjoy learning how things work throug
 
 ### Projects
 - Point of Sale System (Java & MySQL) – In progress
-- Tuition Class Management System – (Java and MySQL) (planned)
+- Class Management System – (Java and MySQL) (planned)
 
 ### Currently Learning
 - Advanced Java
