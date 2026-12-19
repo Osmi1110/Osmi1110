@@ -1,28 +1,38 @@
 # Hi, I'm Osmi! 👋
 
-I'm an IT undergraduate at the Open University of Sri Lanka.
+🎓 IT Undergraduate at the Open University of Sri Lanka
 
-I'm interested in software development and enjoy learning how things work through programming. I have been learning Java, OOP, data structures, SQL and web development.
+I'm an aspiring software developer passionate about building applications and solving problems through programming. I enjoy learning new technologies and understanding how software works, from writing code to designing and developing applications.
 
-### Skills
-- Java
-- SQL / MySQL
-- HTML & CSS
-- Prolog
-- Object-Oriented Programming
-- Data Structures and Algorithms
+### 💻 Technical Skills
 
-### Projects
-- Point of Sale System (Java & MySQL) – In progress
-- Class Management System – (Java and MySQL) (planned)
+- **Programming Languages:** Java, Prolog
+- **Database:** SQL, MySQL
+- **Web Development:** HTML, CSS
+- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures and Algorithms
+- **Tools:** Git, GitHub, VS Code
 
-### Currently Learning
+### 🚀 Projects
+
+- **Point of Sale (POS) System** – Developing a desktop-based application using Java and MySQL.
+- **Class Management System** – Developing a web-based application using Java, Spring Boot, MySQL, HTML, CSS and JavaScript.
+
+### 🌱 Currently Learning
+
 - Advanced Java
 - JavaScript
+- Spring Boot
+- REST API Development
 - Git and GitHub
 
-### Interests
+### 🎯 Interests
+
 - Software Development
+- Backend Development
 - Problem Solving
+- Database Management
 - Application Development
 
+### 📫 Connect With Me
+
+- GitHub: [@Osmi1110](https://github.com/Osmi1110)
